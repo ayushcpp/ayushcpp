@@ -4,7 +4,7 @@
 
 <table>
   <tr>
-    <td valign="top"><img src="./assets/ascii-portrait.svg" width="420" alt="ASCII portrait of Ayush" /></td>
+    <td valign="top"><img src="./assets/dot-portrait.gif" width="420" alt="Portrait of Ayush drawn as a slowly turning cloud of dots" /></td>
     <td valign="top"><img src="./assets/info-card.svg" width="440" alt="Ayush Gairola: Engineer. Love to build things." /></td>
   </tr>
 </table>
@@ -70,6 +70,6 @@
 
 <br><br>
 
-<sub>Portrait, card and heatmap are hand-rolled SVGs in this repo. A GitHub Action redraws the heatmap every day.</sub>
+<sub>The portrait is a point cloud made from a photo with a depth model. Card and heatmap are hand-rolled SVGs in this repo; a GitHub Action redraws the heatmap every day.</sub>
 
 </div>
