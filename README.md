@@ -21,38 +21,38 @@
       <br><br><sub><code>python</code> <code>langchain</code> <code>chromadb</code> <code>gradio</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/ayushcpp/sticker-guess">Sticker Guess</a> · <a href="https://sticker-guess.vercel.app">live ↗</a></h4>
-      A prank meme game that runs in the browser: get through the joke pages, then make faces and hand gestures at your webcam to unlock meme stickers.
-      <br><br><sub><code>javascript</code> <code>mediapipe</code> <code>vercel</code></sub>
+      <h4><a href="https://github.com/ayushcpp/Movie-Recommender-System">Movie Recommender System</a></h4>
+      Content-based recommendations over the TMDB 5000 dataset using cosine similarity, with a Streamlit front end.
+      <br><br><sub><code>python</code> <code>scikit-learn</code> <code>nltk</code> <code>streamlit</code></sub>
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/ayushcpp/AI-Assistant-">Voice Assistant</a></h4>
+      Listens, thinks with a local Gemma 3 model served by Ollama, and talks back: FastRTC speech-to-text and text-to-speech, replying when you pause.
+      <br><br><sub><code>python</code> <code>fastrtc</code> <code>ollama</code></sub>
+    </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/ayushcpp/Fruit-Ninja-Game-with-Computer-Vision-EASY-ONE_-">Fruit Ninja, Hand-Tracked</a></h4>
       Play Fruit Ninja with your index finger: webcam hand tracking drives the system mouse, and raising one finger slices.
       <br><br><sub><code>python</code> <code>opencv</code> <code>mediapipe</code> <code>cvzone</code></sub>
     </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/ayushcpp/Sun-and-Moon">Sun &amp; Moon</a></h4>
-      A 52-second animated storybook that plays live in the browser: voiced, subtitled dialogue between the Sun and the Moon, rendered in WebGL.
-      <br><br><sub><code>typescript</code> <code>three.js</code> <code>vite</code></sub>
-    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/ayushcpp/Movie-Recommender-System">Movie Recommender System</a></h4>
-      Content-based recommendations over the TMDB 5000 dataset using cosine similarity, with a Streamlit front end.
-      <br><br><sub><code>python</code> <code>scikit-learn</code> <code>nltk</code> <code>streamlit</code></sub>
+      <h4><a href="https://github.com/ayushcpp/esp32-spotify-display">ESP32 Spotify Display</a></h4>
+      A small screen that shows the song playing in Spotify on a Linux laptop: album cover, title, artist, timeline and music bars, sent over USB.
+      <br><br><sub><code>c++</code> <code>esp32</code> <code>python</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/ayushcpp/Fingers-Counter">Fingers Counter</a></h4>
-      Counts raised fingers live from the webcam, for one or both hands (up to 10), from MediaPipe's 21 hand landmarks.
-      <br><br><sub><code>python</code> <code>opencv</code> <code>mediapipe</code></sub>
+      <h4><a href="https://github.com/ayushcpp/semantic_image_retrieval_using_hnsw_indexing">Semantic Image Search</a></h4>
+      Type a sentence, get similar images from Flickr30k: CLIP vectors searched with a hand-written HNSW index, 13.9× faster than exact search at 0.946 recall@10. Group project.
+      <br><br><sub><code>c++</code> <code>clip</code> <code>hnsw</code></sub>
     </td>
   </tr>
 </table>
 
-<sub>also: <a href="https://github.com/ayushcpp/HandTracking">HandTracking module</a> · <a href="https://github.com/ayushcpp/Volume-Gesture-Control-with-HAND">gesture volume control</a> · <a href="https://github.com/ayushcpp/AI-Assistant-">voice assistant (FastRTC)</a> · <a href="https://github.com/ayushcpp/DSA">DSA in C++</a></sub>
+<sub>also: <a href="https://github.com/ayushcpp/HandTracking">HandTracking module</a> · <a href="https://github.com/ayushcpp/Fingers-Counter">fingers counter</a> · <a href="https://github.com/ayushcpp/Volume-Gesture-Control-with-HAND">gesture volume control</a></sub>
 
 <br><br>
 
