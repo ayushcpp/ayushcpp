@@ -18,41 +18,41 @@
     <td width="50%" valign="top">
       <h4><a href="https://github.com/ayushcpp/Book-Recommender-System">Book Recommender System</a></h4>
       Finds books by meaning, not keywords: <code>all-MiniLM-L6-v2</code> embeddings of ~5,200 descriptions in ChromaDB, with category filters and ranking by emotional tone, served through Gradio.
-      <br><br><sub><code>python</code> <code>langchain</code> <code>chromadb</code> <code>gradio</code></sub>
+      <br><br><sub><code>Python</code> <code>LangChain</code> <code>ChromaDB</code> <code>Gradio</code></sub>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/ayushcpp/Movie-Recommender-System">Movie Recommender System</a></h4>
       Content-based recommendations over the TMDB 5000 dataset using cosine similarity, with a Streamlit front end.
-      <br><br><sub><code>python</code> <code>scikit-learn</code> <code>nltk</code> <code>streamlit</code></sub>
+      <br><br><sub><code>Python</code> <code>scikit-learn</code> <code>NLTK</code> <code>Streamlit</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/ayushcpp/AI-Assistant-">Voice Assistant</a></h4>
       Listens, thinks with a local Gemma 3 model served by Ollama, and talks back: FastRTC speech-to-text and text-to-speech, replying when you pause.
-      <br><br><sub><code>python</code> <code>fastrtc</code> <code>ollama</code></sub>
+      <br><br><sub><code>Python</code> <code>FastRTC</code> <code>Ollama</code></sub>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/ayushcpp/Fruit-Ninja-Game-with-Computer-Vision-EASY-ONE_-">Fruit Ninja, Hand-Tracked</a></h4>
       Play Fruit Ninja with your index finger: webcam hand tracking drives the system mouse, and raising one finger slices.
-      <br><br><sub><code>python</code> <code>opencv</code> <code>mediapipe</code> <code>cvzone</code></sub>
+      <br><br><sub><code>Python</code> <code>OpenCV</code> <code>MediaPipe</code> <code>cvzone</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/ayushcpp/esp32-spotify-display">ESP32 Spotify Display</a></h4>
-      A small screen that shows the song playing in Spotify on a Linux laptop: album cover, title, artist, timeline and music bars, sent over USB.
-      <br><br><sub><code>c++</code> <code>esp32</code> <code>python</code></sub>
+      <h4><a href="https://github.com/ayushcpp/Spotify-Charm">Spotify Charm</a></h4>
+      An ESP32 screen that shows the song playing in Spotify on a Linux laptop: album cover, title, artist, timeline and music bars, sent over USB.
+      <br><br><sub><code>C++</code> <code>ESP32</code> <code>Python</code></sub>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/ayushcpp/semantic_image_retrieval_using_hnsw_indexing">Semantic Image Search</a></h4>
       Type a sentence, get similar images from Flickr30k: CLIP vectors searched with a hand-written HNSW index, 13.9× faster than exact search at 0.946 recall@10. Group project.
-      <br><br><sub><code>c++</code> <code>clip</code> <code>hnsw</code></sub>
+      <br><br><sub><code>C++</code> <code>CLIP</code> <code>HNSW</code></sub>
     </td>
   </tr>
 </table>
 
-<sub>also: <a href="https://github.com/ayushcpp/HandTracking">HandTracking module</a> · <a href="https://github.com/ayushcpp/Fingers-Counter">fingers counter</a> · <a href="https://github.com/ayushcpp/Volume-Gesture-Control-with-HAND">gesture volume control</a></sub>
+<sub>Also: <a href="https://github.com/ayushcpp/HandTracking">HandTracking Module</a> · <a href="https://github.com/ayushcpp/Fingers-Counter">Fingers Counter</a> · <a href="https://github.com/ayushcpp/Volume-Gesture-Control-with-HAND">Gesture Volume Control</a></sub>
 
 <br><br>
 
