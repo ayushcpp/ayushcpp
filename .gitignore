@@ -2,6 +2,7 @@
 *.jpg
 *.jpeg
 *.png
+!assets/dot-portrait.png
 *.heic
 *.webp
 
