@@ -4,7 +4,7 @@
 
 <table>
   <tr>
-    <td valign="top"><img src="./assets/dot-portrait.gif" width="420" alt="Portrait of Ayush drawn in dots, turning gently from side to side" /></td>
+    <td valign="top"><img src="./assets/dot-portrait.gif" width="420" alt="Portrait of Ayush drawn as a slowly turning cloud of dots" /></td>
     <td valign="top"><img src="./assets/info-card.svg" width="440" alt="Ayush Gairola: Engineer. Love to build things." /></td>
   </tr>
 </table>
