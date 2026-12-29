@@ -27,16 +27,8 @@ USER, HOST = "ayush", "github"
 # Keep values under ~44 characters so they fit at this width.
 INFO = [
     ("Name", "Ayush Gairola"),
-    ("Role", "ML engineer in the making"),
-    ("Focus", "Computer Vision · NLP · LLM apps"),
-    ("ML", "OpenCV · MediaPipe · scikit-learn · pandas"),
-    ("", "LangChain · ChromaDB · sentence-transformers"),
-    ("Builds", "CV toys · recommenders · browser games"),
-    ("Grind", "DSA in C++ · LeetCode · GfG"),
-    ("OS", "Fedora KDE · Arch Hyprland"),
-    ("Shell", "zsh · kitty"),
-    ("Uptime", "on GitHub since Jul 2025"),
-    ("Locale", "en_IN · India"),
+    ("Role", "Engineer"),
+    ("", "Love to build things"),
 ]
 
 PALETTE = ["#484f58", "#ff7b72", "#7ee787", "#d29922", "#79c0ff", "#d2a8ff", "#a5d6ff", "#e6edf3"]
